@@ -14,7 +14,7 @@ cd -- "$(git rev-parse --show-toplevel)"
 
 # 1) Interne Netz-/Hostnamen:
 #    interne 10.<VLAN>.x.x Host-IPs aller VLANs (2. Oktett nonzero) + Exposed-Net;
-#    private 192.168.x.x; interne Router-Domain (fritz.box);
+#    private 192.168.x.x; interne Router-Domain;
 #    Proxmox-Realm root@pam.
 #    Bewusst NICHT erfasst (generische Beispiele): RFC1918-CIDR-Ranges (/8,/12,/16),
 #    Doku-Beispiel-Backends 10.0.0.x sowie RFC5737-Doku-IPs (192.0.2.x/198.51.100.x/203.0.113.x).
